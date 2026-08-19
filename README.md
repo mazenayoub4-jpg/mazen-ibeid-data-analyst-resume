@@ -25,3 +25,4 @@ Data Analyst with hands-on experience in SQL, Power BI, and Python. Passionate a
 Feel free to reach out via
 Email: mazenayoub4@gmail.com
 Linkedin Profile: www.linkedin.com/in/mazen-ayoub-b8a0b53ba
+Portofolio: https://github.com/mazenayoub4-jpg
